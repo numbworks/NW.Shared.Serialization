@@ -15,6 +15,7 @@ Console.WriteLine($"Library '{libraryName}' loaded successfully.");
 
 #region Custom Logic
 
+public record Settings(string Theme, string Language);
 Settings settings = new("Dark", "English");
 
 string entryPointName = "Serializer`1";
