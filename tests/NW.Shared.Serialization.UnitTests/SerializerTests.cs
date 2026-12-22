@@ -138,7 +138,9 @@ namespace NW.Shared.Serialization.UnitTests
             string actual = new Serializer<LabeledExample>().Serialize(objects: objects);
 
             // Assert
-            Assert.That(expected, Is.EqualTo(actual));
+            Assert.That(
+                ObjectMother.NormalizeNewLines(expected), 
+                Is.EqualTo(ObjectMother.NormalizeNewLines(actual)));
 
         }
 
@@ -154,7 +156,9 @@ namespace NW.Shared.Serialization.UnitTests
             string actual = new Serializer<TextSnippet>().Serialize(objects: objects);
 
             // Assert
-            Assert.That(expected, Is.EqualTo(actual));
+            Assert.That(
+                ObjectMother.NormalizeNewLines(expected), 
+                Is.EqualTo(ObjectMother.NormalizeNewLines(actual)));
 
         }
 
@@ -171,7 +175,9 @@ namespace NW.Shared.Serialization.UnitTests
             string actual = new Serializer<TextSnippet>().Serialize(obj: obj);
 
             // Assert
-            Assert.That(expected, Is.EqualTo(actual));
+            Assert.That(
+                ObjectMother.NormalizeNewLines(expected), 
+                Is.EqualTo(ObjectMother.NormalizeNewLines(actual)));
 
         }
 
@@ -187,7 +193,9 @@ namespace NW.Shared.Serialization.UnitTests
             string actual = new Serializer<TextClassifierSession>().Serialize(obj: obj);
 
             // Assert
-            Assert.That(expected, Is.EqualTo(actual));
+            Assert.That(
+                ObjectMother.NormalizeNewLines(expected), 
+                Is.EqualTo(ObjectMother.NormalizeNewLines(actual)));
 
         }
 
@@ -284,8 +292,3 @@ namespace NW.Shared.Serialization.UnitTests
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 13.02.2024
-*/

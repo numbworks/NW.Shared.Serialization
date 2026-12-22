@@ -257,12 +257,10 @@ namespace NW.Shared.Serialization.UnitTests.Utilities
 
         }
 
+        public static string NormalizeNewLines(string str) =>
+            str.Replace("\r\n", "\n").Replace("\r", "\n");
+
         #endregion
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 13.02.2024
-*/
