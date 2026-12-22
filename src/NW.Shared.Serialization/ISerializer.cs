@@ -33,8 +33,3 @@ namespace NW.Shared.Serialization
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 06.11.2022
-*/

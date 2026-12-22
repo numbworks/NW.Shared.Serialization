@@ -61,8 +61,3 @@ namespace NW.Shared.Serialization.JsonSerializerConverters
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 13.02.2024
-*/
