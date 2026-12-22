@@ -257,6 +257,9 @@ namespace NW.Shared.Serialization.UnitTests.Utilities
 
         }
 
+        public static string NormalizeNewLines(string str) =>
+            str.Replace("\r\n", "\n").Replace("\r", "\n");
+
         #endregion
 
     }
