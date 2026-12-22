@@ -1,0 +1,26 @@
+{
+    "name": "nw.shared.serialization",
+    "image": "nw.shared.serialization:main",
+    "initializeCommand": "cd .devcontainer/main && docker build -f Dockerfile -t nw.shared.serialization:main ../..",
+    "runArgs": ["--name", "nw.shared.serialization-main"],
+    "containerEnv": {
+        "DEVCONTAINER_NAME": "nw.shared.serialization",
+        "DOTNET_BIN_PATH": "/workspaces/.dotnet-bin"
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {},
+            "extensions": [
+                "ms-dotnettools.csdevkit",
+                "ms-dotnettools.csharp",
+                "ms-vscode.PowerShell",
+                "shd101wyy.markdown-preview-enhanced"
+            ]
+        }
+    },
+    "mounts": [
+        "source=nw.shared.serialization-cache,target=/cache,type=volume",
+        "source=${localEnv:USERPROFILE}/Desktop/nw.shared.serialization/,target=/home/nw.shared.serialization/,type=bind,consistency=cached"
+    ],
+    "postStartCommand": "bash .devcontainer/main/devcontainer.sh"
+}
